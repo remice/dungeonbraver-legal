@@ -91,3 +91,10 @@ footer {
   color: var(--muted);
   font-size: 14px;
 }
+
+:lang(ja), :lang(zh-TW) { word-break: normal; }
+:lang(ja) { font-family: -apple-system, "Segoe UI", "Hiragino Sans", "Noto Sans JP", "Yu Gothic", sans-serif; }
+:lang(zh-TW) { font-family: -apple-system, "Segoe UI", "PingFang TC", "Noto Sans TC", "Microsoft JhengHei", sans-serif; }
+
+.table-wrap table { min-width: 640px; }
+.table-wrap th, .table-wrap td { overflow-wrap: break-word; }
